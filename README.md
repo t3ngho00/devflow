@@ -2,13 +2,20 @@
 
 DevFlow is a full-stack Q&A platform for developers. Search and filter questions, post answers, vote on useful responses, and save threads to revisit. The platform also supports reputation and AI-generated answers.
 
-[Open the sign-in screen](https://devflow-kappa-jet.vercel.app/signin) · [Run locally](#run-locally) · [Browse the source](https://github.com/t3ngho00/devflow)
+[Browse the live question feed](https://devflow-kappa-jet.vercel.app/) · [Open the sign-in screen](https://devflow-kappa-jet.vercel.app/signin) · [Run locally](#run-locally)
 
 ## Application preview
 
+![DevFlow’s live question feed with community posts, search, filters, and tags](devflow-question-feed.jpg)
+
+The feed and sign-in image below were captured from the deployed app.
+
+<details>
+<summary>View the sign-in screen</summary>
+
 ![DevFlow’s real sign-in screen with email and password, GitHub, and Google options](devflow-sign-in.jpg)
 
-The screenshot is from the deployed app. The sign-in screen loads. The public question feed currently returns a server error, so use a configured local instance to try the full workflow.
+</details>
 
 ### Try the question-to-answer workflow
 
